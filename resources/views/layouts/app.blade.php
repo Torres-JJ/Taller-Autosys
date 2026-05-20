@@ -100,6 +100,14 @@
                 <a href="{{ route('reports.index') }}" class="nav-link {{ request()->routeIs('reports.*') ? 'active' : '' }}">
                       <span class="material-symbols-outlined">analytics</span><span>Reportes</span>
                   </a>
+                  <li class="nav-item">
+    <li class="nav-item">
+    {{-- ✅ Cambiado para que al hacer clic te lleve al Inventario/Historial de registros --}}
+    <a class="nav-link {{ Request::is('sales*') ? 'active' : '' }}" href="{{ route('sales.index') }}">
+        <span class="material-symbols-outlined align-middle me-2">shopping_cart</span>
+        <span>Ventas</span>
+    </a>
+</li>
                 <hr class="mx-3 border-secondary opacity-25">
 
                 <a class="nav-link text-danger" href="{{ route('logout') }}" 
